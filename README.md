@@ -8,7 +8,9 @@ A collection of Python learning materials and practice code, organized by topic.
 PythonProgramming/
 ├── Fundamentals/   # Core Python concepts and exercises
 ├── Numpy/          # NumPy library examples and practice
-└── Pandas/         # Pandas library examples and practice
+├── ML/             # Machine Learning
+├── DL/             # Deep Learning
+└── Pandas/  # Pandas library examples and practice
 ```
 
 ### Fundamentals
